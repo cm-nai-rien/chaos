@@ -1,5 +1,21 @@
 [
     {
+        "title": "安妮‧華達",
+        "author": "羅荷‧阿德勒（Laure Adler）",
+        "date_display": "November 23, 2026",
+        "date_sort": "2026-11-23",
+        "review": "",
+        "rating": "4",
+        "cover": "https://books.google.com/books/content?id=GXO6EQAAQBAJ&printsec=frontcover&img=1&zoom=0&source=gbs_api",
+        "pages": "287",
+        "year_published": "2026",
+        "genres": [
+            "Performing Arts",
+            "Biography & Autobiography"
+        ],
+        "isbn": "9786267685440"
+    },
+    {
         "title": "我是炸藥：尼采傳",
         "author": "蘇．普莉朵（Sue Prideaux）",
         "date_display": "October 26, 2026",
